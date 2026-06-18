@@ -213,20 +213,17 @@ crontab -e
 Rodar dentro da pasta do projeto:
 
 ```bash
-cd /Users/bruno/Documents/99_Dev/gh/api-bacen
 python3 pix_bcb_mensal.py --mes anterior --saida dados_pix
 ```
 
 Baixar maio de 2024 em JSON:
 
 ```bash
-cd /Users/bruno/Documents/99_Dev/gh/api-bacen
 python3 pix_bcb_mensal.py --mes 2024-05 --formato json --saida dados_pix
 ```
 
 Gerar indicadores com histórico completo da API:
 
 ```bash
-cd /Users/bruno/Documents/99_Dev/gh/api-bacen
 python3 pix_bcb_mensal.py --indicadores-api --inicio 2020-11 --fim anterior --saida dados_pix
 ```
